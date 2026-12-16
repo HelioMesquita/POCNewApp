@@ -1,6 +1,6 @@
 # POCNewApp
 
-POC for APPS-1215: the redesigned iOS app as a Swift package (`NewExperience`), embedded in the
+Redesigned iOS app as a Swift package (`NewExperience`), embedded in the
 current app and switched by a flag.
 
 - iOS 18, Swift 6 with strict concurrency, MainActor by default.
